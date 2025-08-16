@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Tienda de Música - Ritmos del Mundo</title>
+</head>
+<body>
+
+    <header>
+        <h1>🎵 Ritmos del Mundo 🎵</h1>
+        <h2>"La música que amas, en un solo lugar"</h2>
+        <hr>
+    </header>
+
+    <section id="quienes-somos">
+        <h2>¿Quiénes somos?</h2>
+        <p>
+            Bienvenido a <b>Ritmos del Mundo</b>, una tienda virtual dedicada a la música. 
+            Aquí podrás explorar <em>diferentes géneros musicales</em>, descubrir artistas emergentes 
+            y adquirir tus álbumes favoritos.
+        </p>
+        <p>
+            Nuestra misión es llevar la pasión por la música a todos los rincones del mundo.
+        </p>
+    </section>
+
+    <section>
+        <h2>Explora nuestra galería</h2>
+        <img src="./Img/InstrumentoMusical.jpg" alt="Instrumento musical" width="200" style="border:2px solid black;">
+        <img src="./Img/Concierto.jpg" alt="Concierto en vivo" width="200" style="border:2px solid black;">
+        <img src="./Img/Vinilo.jpg" alt="Vinilos clásicos" width="200" style="border:2px solid black;">
+    </section>
+
+    <br> 
+
+    <section>
+        <h2>Géneros más populares</h2>
+        <h3>Top 3 más escuchados</h3>
+        <ol>
+            <li>Rock</li>
+            <li>Pop</li>
+            <li>Reguetón</li>
+        </ol>
+
+        <h3>Otros géneros destacados</h3>
+        <ul>
+            <li>Jazz</li>
+            <li>Salsa</li>
+            <li>Electrónica</li>
+            <li>Clásica</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Precios de Álbumes</h2>
+        <table border="1" cellpadding="5">
+            <tr>
+                <th>Álbum</th>
+                <th>Artista</th>
+                <th>Precio</th>
+            </tr>
+            <tr>
+                <td>Thriller</td>
+                <td>Michael Jackson</td>
+                <td>$20</td>
+            </tr>
+            <tr>
+                <td>Back in Black</td>
+                <td>AC/DC</td>
+                <td>$18</td>
+            </tr>
+            <tr>
+                <td>Random Access Memories</td>
+                <td>Daft Punk</td>
+                <td>$22</td>
+            </tr>
+        </table>
+    </section>
+
+    <section>
+        <h2>Explora más</h2>
+        <p>Visita nuestra <a href="#quienes-somos">sección de Quiénes Somos</a> (enlace interno).</p>
+        <p>Escucha más música en <a href="https://www.spotify.com/" target="_blank">Spotify</a> (enlace externo).</p>
+    </section>
+
+    <section>
+        <h2>Video destacado</h2>
+        <iframe width="560" height="315" src="https://www.youtube.com/watch?v=w3viBe2Q0P8" 
+                title="Imagine Dragons - Radioactive" frameborder="0" allowfullscreen></iframe>
+    </section>
+
+    <section>
+        <h2>Contáctanos</h2>
+        <form>
+            <label for="nombre">Nombre:</label><br>
+            <input type="text" id="nombre" name="nombre"><br><br>
+
+            <label for="correo">Correo:</label><br>
+            <input type="email" id="correo" name="correo"><br><br>
+
+            <label for="genero">Género favorito:</label><br>
+            <select id="genero" name="genero">
+                <option value="rock">Rock</option>
+                <option value="pop">Pop</option>
+                <option value="jazz">Jazz</option>
+                <option value="otro">Otro</option>
+            </select><br><br>
+
+            <label for="mensaje">Mensaje:</label><br>
+            <textarea id="mensaje" name="mensaje"></textarea><br><br>
+
+            <button type="submit">Enviar</button>
+        </form>
+    </section>
+
+    <footer>
+        <hr>
+        <p>&copy; 2025 Ritmos del Mundo | Contacto: info@ritmosdelmundo.com</p>
+    </footer>
+
+</body>
+</html>
